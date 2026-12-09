@@ -1,0 +1,321 @@
+.demo-ribbon {
+  background: #201d2a;
+  color: #f4efff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 5%;
+  font-size: 12px;
+}
+.demo-ribbon a,
+.demo-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+.demo-ribbon a {
+  min-height: 32px;
+}
+.demo-wrap {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+.demo {
+  min-height: 90vh;
+  padding-bottom: 5vw;
+}
+.demo p {
+  color: inherit;
+  opacity: 0.88;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 68ch;
+}
+.demo-nav,
+.demo-nav div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 19px;
+}
+.demo-nav {
+  border-bottom: 1px solid currentColor;
+  padding: 18px 0;
+}
+.demo-nav > a {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+}
+.demo-nav div a {
+  font-size: 13px;
+  padding: 10px 0;
+}
+.demo a:hover {
+  text-decoration: underline;
+}
+.demo header {
+  padding: clamp(35px, 6vw, 80px) 0;
+}
+.demo header p {
+  max-width: 51ch;
+  margin-top: 18px;
+}
+.demo .mono {
+  font-size: 10px;
+}
+.demo h1 {
+  font-size: clamp(52px, 8vw, 112px);
+  margin-top: 12px;
+}
+.demo-about {
+  padding: 45px 0;
+  border-top: 1px solid currentColor;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 22px;
+}
+.demo-about h2,
+.demo article h2 {
+  font-size: clamp(28px, 4vw, 52px);
+}
+.architect {
+  background: #f4f1e8;
+  color: #302e26;
+}
+.architect :is(h1, h2),
+.architect .demo-nav > a,
+.executive :is(h1, h2),
+.scholar :is(h1, h2) {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.arch-projects article {
+  margin-bottom: 48px;
+}
+.arch-projects img {
+  width: 100%;
+  height: clamp(250px, 41vw, 530px);
+  object-fit: cover;
+}
+.project-caption {
+  padding-block: 20px;
+}
+.project-process {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  border-top: 1px solid #c6beaf;
+  padding-top: 18px;
+}
+.project-process h3,
+.business-grid h3,
+.campaign-grid h3 {
+  font-size: 19px;
+  margin-bottom: 7px;
+}
+.project-process p {
+  font-size: 14px;
+}
+.creative {
+  background: #ffd1df;
+  color: #402031;
+}
+.creative header h1 {
+  font-size: clamp(70px, 11vw, 155px);
+  letter-spacing: -0.08em;
+}
+.creative i {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.work-wall {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+  padding-bottom: 50px;
+  align-items: start;
+}
+.work-wall article:nth-child(2) {
+  margin-top: 60px;
+}
+.work-wall img,
+.type-poster {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.type-poster {
+  background: #f35732;
+  color: #241614;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  padding: 7%;
+  font: 700 clamp(32px, 5vw, 84px)/0.9 var(--heading);
+  letter-spacing: -0.08em;
+}
+.type-poster svg {
+  width: 50%;
+  height: 45%;
+  align-self: end;
+}
+.creative-note {
+  padding-top: 15px;
+}
+.creative-note h2 {
+  margin: 5px 0 12px;
+}
+.executive {
+  background: #142c42;
+  color: #f9f2df;
+}
+.executive header {
+  border-bottom: 2px solid #d2bc89;
+}
+.business-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 7%;
+  padding: 40px 0;
+}
+.business-grid aside {
+  padding-left: 25px;
+  border-left: 1px solid #798997;
+}
+.business-grid h2 {
+  margin-top: 12px;
+}
+.business-grid h3 {
+  margin-top: 26px;
+}
+.demo-download {
+  margin-top: 25px;
+  padding: 12px 18px;
+  background: #ece5ce;
+  color: #142c42;
+}
+.marketer {
+  background: #eff4d8;
+  color: #1a3027;
+}
+.marketer header h1 {
+  position: relative;
+  font-size: clamp(70px, 10vw, 145px);
+}
+.marketer header h1 svg {
+  width: 21%;
+  height: 86%;
+  position: absolute;
+  left: 56%;
+  top: 0;
+  color: #688624;
+}
+.campaign {
+  border: 2px solid #25392a;
+  padding: 30px;
+  background: #d8ec8f;
+  margin: 0 0 32px;
+}
+.campaign h2 {
+  margin: 13px 0 25px;
+}
+.campaign-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+.marketer .demo-about a {
+  text-decoration: underline;
+}
+.scholar {
+  background: #f6f4eb;
+  color: #354433;
+}
+.notebook {
+  display: grid;
+  grid-template-columns: 0.9fr 1.25fr;
+  gap: 7%;
+  padding: 45px 0;
+}
+.notebook header {
+  align-self: start;
+  padding: 10px 0;
+}
+.notebook h1 {
+  font-size: clamp(50px, 6.5vw, 90px);
+  margin-bottom: 20px;
+}
+.notebook header a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 600;
+  margin-top: 18px;
+}
+.notebook section {
+  padding: 20px 0;
+  border-top: 1px solid #97a48c;
+}
+.notebook h2 {
+  font-size: 31px;
+  margin: 14px 0 10px;
+}
+.notebook article + article {
+  margin-top: 25px;
+}
+@media (max-width: 700px) {
+  .demo-ribbon {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font-size: 11px;
+  }
+  .demo-ribbon span {
+    order: 3;
+    width: 100%;
+    text-align: center;
+  }
+  .demo-nav,
+  .demo-nav div {
+    gap: 12px;
+  }
+  .demo-nav > a {
+    font-size: 18px;
+  }
+  .demo-nav div a {
+    font-size: 12px;
+  }
+  .work-wall,
+  .project-process,
+  .business-grid,
+  .campaign-grid,
+  .notebook,
+  .demo-about {
+    grid-template-columns: 1fr;
+  }
+  .business-grid aside {
+    border: 0;
+    padding: 22px 0;
+  }
+  .work-wall article:nth-child(2) {
+    margin: 0;
+  }
+  .notebook {
+    gap: 18px;
+  }
+  .campaign {
+    padding: 22px;
+  }
+  .demo-about {
+    padding: 28px 0;
+  }
+  .demo-ribbon {
+    padding-block: 4px;
+  }
+  .demo .mono {
+    letter-spacing: 0.05em;
+  }
+}
